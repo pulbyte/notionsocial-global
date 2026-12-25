@@ -8,7 +8,7 @@ test("enforced limits", () => {
   expect(pinned).toEqual([
     ["x", 280, 4],
     ["facebook", 63206, 10],
-    ["instagram", 2200, 10],
+    ["instagram", 2200, 20],
     ["linkedin", 3000, 10],
     ["youtube", 5000, 1],
     ["tiktok", 2200, 35],
