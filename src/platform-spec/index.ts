@@ -73,7 +73,8 @@ export const PLATFORM_SPEC: Record<SpecPlatform, PlatformSpec> = {
   },
   instagram: {
     text: {max: 2200, unit: "utf16"},
-    media: {max: 10, videoMax: 1, ...META_MEDIA},
+    // Content Publishing API: a carousel takes up to 20 children (was 10).
+    media: {max: 20, videoMax: 1, ...META_MEDIA},
     firstComment: {max: 8000},
     options: [
       FIRST_COMMENT_DELAY,
